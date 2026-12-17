@@ -79,7 +79,7 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
   },

@@ -7,7 +7,7 @@ Small, dependency-free easing functions for JavaScript and TypeScript. The packa
 ## Install
 
 ```sh
-npm install https://codeload.github.com/bluehexagons/easing/tar.gz/refs/tags/v0.6.0
+npm install https://codeload.github.com/bluehexagons/easing/tar.gz/refs/tags/v0.6.1
 ```
 
 ## Use
@@ -91,4 +91,4 @@ node --test --test-reporter=spec --test-timeout=10000 --test-name-pattern='unpub
 
 Releases are created with `npm run release` after updating the version. GitHub Actions verifies the supported Node versions.
 
-Derived from [Easie](https://github.com/jimjeffers/Easie) and Robert Penner's easing equations. Licensed under [Apache-2.0](LICENSE).
+Licensed under [Apache-2.0](LICENSE). The classic curves adapt Robert Penner's easing equations by way of [Easie](https://github.com/jimjeffers/Easie). Keep [their notice](NOTICE.txt) with copies of this package.

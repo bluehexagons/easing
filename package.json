@@ -1,6 +1,6 @@
 {
   "name": "@bluehexagons/easing",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "A light library of easing functions",
   "keywords": [
     "easing",
@@ -24,7 +24,8 @@
   "files": [
     "dist",
     "cjs",
-    "docs"
+    "docs",
+    "NOTICE.txt"
   ],
   "type": "module",
   "sideEffects": false,
